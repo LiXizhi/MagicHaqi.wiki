@@ -14,4 +14,6 @@
 <a href="http://www.paracraft.cn/wp-content/haqinews/haqinews2016.1.pdf">
 <img class="alignnone size-full wp-image-1198" src="http://www.paracraft.cn/wp-content/uploads/2014/11/haqinews2016.1.png" alt="haqinews2016.1" width="220" height="312" />
 </a>
-
+<a href="https://github.com/LiXizhi/MagicHaqi/files/129588/HaqiNews2016.2.pdf">
+<img class="alignnone size-full wp-image-1198" src="https://cloud.githubusercontent.com/assets/94537/13032695/d14a6870-d337-11e5-8d7e-a4e470434f5a.png" alt="haqinews2016.1" width="220" height="312" />
+</a>

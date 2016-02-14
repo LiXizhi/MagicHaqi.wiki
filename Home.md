@@ -10,10 +10,8 @@
 > [Paracraft百科网站](https://github.com/LiXizhi/ParaCraft/wiki/)建设中，欢迎成为[贡献者](https://github.com/LiXizhi/ParaCraft/wiki/HowToContribute)
 
 ### 哈奇时报 (点击下面图片查看)
+![haqinews2016 1](https://cloud.githubusercontent.com/assets/94537/13032726/e56d6e8c-d338-11e5-82dd-6ccf5a5fb139.png)
+>[haqinews2016.1.pdf](https://github.com/LiXizhi/MagicHaqi/files/129595/haqinews2016.1.pdf)
 
-<a href="http://www.paracraft.cn/wp-content/haqinews/haqinews2016.1.pdf">
-<img class="alignnone size-full wp-image-1198" src="http://www.paracraft.cn/wp-content/uploads/2014/11/haqinews2016.1.png" alt="haqinews2016.1" width="220" height="312" />
-</a>
-<a href="https://github.com/LiXizhi/MagicHaqi/files/129588/HaqiNews2016.2.pdf">
-<img class="alignnone size-full wp-image-1198" src="https://cloud.githubusercontent.com/assets/94537/13032695/d14a6870-d337-11e5-8d7e-a4e470434f5a.png" alt="haqinews2016.1" width="220" height="312" />
-</a>
+![haqinews2016 2](https://cloud.githubusercontent.com/assets/94537/13032695/d14a6870-d337-11e5-8d7e-a4e470434f5a.png)
+>[HaqiNews2016.2.pdf](https://github.com/LiXizhi/MagicHaqi/files/129588/HaqiNews2016.2.pdf)
